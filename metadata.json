@@ -1,0 +1,6 @@
+{
+  "name": "English for IT — Study Bank",
+  "description": "منصة المذاكرة الشاملة لمادة English for IT & Cyber Technology — إعداد Fathy Said",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
